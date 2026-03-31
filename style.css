@@ -5,3 +5,22 @@ body{
     height: 100vh;
     background: #e7e3dc;
 }
+.time {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 36px;
+    letter-spacing: 5px;
+    color: #2b2b2b;
+    text-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+.container {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: #e7e3dc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 
+        10px 10px 20px rgba(0, 0, 0, 0.15),
+        -10px -10px 20px rgba(255, 255, 255, 0.7);
+}
